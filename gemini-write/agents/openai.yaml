@@ -1,0 +1,3 @@
+interface:
+  display_name: "Gemini 写作"
+  short_description: "通过本机 Antigravity 调用 Gemini 写作并将正文返回 Codex"
